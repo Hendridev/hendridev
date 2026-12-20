@@ -3,23 +3,21 @@
      bg #F8FAFB · ink #17333F · muted #5C707A · line #DCE9EF · soft #E2F1F8 · softer #F0F7FB
      dark: bg #071722 · softer #0C2635 · soft #12394E · ink #EAF4F9 · muted #ACC6D3
      radius-card 1.75rem · shadow-card 0 18px 44px -28px rgb(6 90 125/.28)
-     ease-brand cubic-bezier(.22,1,.36,1) · font articulat-cf 500/600/700/800 — teks hero sebagai outline vektor agar persis di GitHub -->
+     ease-brand cubic-bezier(.22,1,.36,1)
+     font articulat-cf 500/600/700/800 — teks hero sebagai outline vektor agar persis di GitHub -->
 
 <div align="center">
 
 <a href="https://github.com/Hendridev?tab=repositories">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg"/>
-  <img src="./assets/hero-light.svg" alt="Hendri Agustono — Full-Stack Web Developer dari Pontianak" width="100%"/>
+  <img src="./assets/hero-light.svg" alt="Hendri Agustono, developer dari Pontianak" width="100%"/>
 </picture>
 </a>
 
-<a href="https://github.com/Hendridev">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2600&pause=900&color=0B7CA6&center=true&vCenter=true&width=700&lines=Dashboard+operasional+%26+aplikasi+bisnis;Laravel+%E2%80%A2+Vue+%E2%80%A2+Astro+%E2%80%A2+Tailwind;Data%2C+statistika+%26+AI+terapan;Gonna+learn+anything%2C+literally+anything." alt="Typing introduction"/>
-</a>
-
 <p>
-  <a href="https://github.com/Hendridev?tab=followers"><img src="https://img.shields.io/github/followers/Hendridev?style=flat-square&logo=github&label=Followers&labelColor=04455F&color=0B7CA6" alt="GitHub followers"/></a>
+  <a href="https://github.com/Hendridev?tab=followers"><img src="https://img.shields.io/github/followers/Hendridev?style=flat-square&logo=github&label=Followers&labelColor=04455F&color=0B7CA6" alt="Followers"/></a>
+  <a href="https://github.com/Hendridev?tab=repositories"><img src="https://img.shields.io/github/stars/Hendridev?style=flat-square&logo=github&label=Stars&labelColor=04455F&color=0B7CA6" alt="Stars"/></a>
   <img src="https://komarev.com/ghpvc/?username=Hendridev&style=flat-square&color=0B7CA6&label=Profile+Views" alt="Profile views"/>
   <a href="https://orcid.org/0009-0009-3825-2450"><img src="https://img.shields.io/badge/ORCID-0009--0009--3825--2450-A6CE39?style=flat-square&logo=orcid&logoColor=white&labelColor=04455F" alt="ORCID"/></a>
 </p>
@@ -28,24 +26,21 @@
 
 <div align="center"><img src="./assets/divider.svg" alt="" width="100%"/></div>
 
-## 01 — Tentang Saya
+## Halo, aku Hendri 👋
 
-Developer dari **Pontianak, Kalimantan Barat** yang percaya aplikasi bisnis harus seenak kopi favorit: **cepat disajikan, konsisten rasanya, dan bikin orang balik lagi.** Saya membangun dashboard operasional, landing page, dan design system — lalu di sela-selanya bereksperimen dengan data dan AI.
+Aku developer dari Pontianak. Sehari-hari aku bikin aplikasi web buat kebutuhan operasional bisnis — yang paling sering dashboard, karena di situlah data yang tadinya tersebar di chat, kertas, dan spreadsheet akhirnya bisa dibaca dengan tenang.
 
-- 🔭 Fokus saat ini: **dashboard operasional multi-outlet berbasis Laravel**
-- 🎨 Peduli pada **UI aesthetic, animasi halus, dan komponen yang konsisten**
-- 🌱 Sedang mendalami **statistika, forecasting, dan AI terapan**
-- 💬 Tanya saya soal **Laravel, Vue, Astro, Tailwind CSS, dan Python**
+Di luar itu aku suka ngoprek hal-hal kecil: virtual tour kampung halaman, materi statistika, sampai analisis sentimen. Nggak semuanya jadi produk, tapi semuanya ngajarin sesuatu.
 
-## 02 — Menu Andalan
+> *“Gonna learn anything, literally anything.”* — itu bio-ku sejak dulu, dan masih berlaku.
 
-| Menu | Isi | Status |
-|---|---|---|
-| ☕ **Dashboard Operasional** | Checklist, kas, stok, laporan — satu tempat untuk banyak outlet | `★ Best Seller` |
-| 🧊 **Landing Page & Design System** | Website brand yang bersih, cepat, dan terdokumentasi rapi | `Favorit` |
-| 🍵 **Data & AI Eksperimen** | Statistika, ARIMA forecasting, sentiment analysis | `Menu Baru` |
+**Lagi fokus ke:**
 
-## 03 — Tech Stack
+- Dashboard operasional outlet pakai Laravel — checklist, kas, stok, laporan, semuanya satu pintu
+- Design system yang rapi, biar tampilan nggak berubah-ubah tiap halaman
+- Belajar data pelan-pelan: statistika, forecasting, dan AI yang benar-benar kepakai
+
+## Yang sering kupakai
 
 <div align="center">
 
@@ -53,14 +48,16 @@ Developer dari **Pontianak, Kalimantan Barat** yang percaya aplikasi bisnis haru
 
 </div>
 
-| Area | Tools |
+| | |
 |---|---|
 | **Backend** | Laravel · PHP · MySQL · REST API |
 | **Frontend** | Vue.js · Astro · Blade · Tailwind CSS · Alpine.js · JavaScript |
-| **Data & AI** | Python · Jupyter Notebook · Statistika · ARIMA · Sentiment Analysis |
-| **Workflow** | Git · GitHub · Figma · VS Code |
+| **Data** | Python · Jupyter Notebook · statistika · ARIMA · sentiment analysis |
+| **Sehari-hari** | Git · GitHub · Figma · VS Code · kopi susu |
 
-## 04 — Featured Projects
+## Proyek pilihan
+
+Empat ini yang paling mewakili caraku kerja belakangan ini:
 
 <div align="center">
 
@@ -72,40 +69,79 @@ Developer dari **Pontianak, Kalimantan Barat** yang percaya aplikasi bisnis haru
 
 </div>
 
+- **[tiny-crud](https://github.com/Hendridev/tiny-crud)** — CRUD sekecil mungkin pakai Astro. Buat membuktikan yang sederhana pun bisa rapi.
+- **[temajuk-virtualtour](https://github.com/Hendridev/temajuk-virtualtour)** — virtual tour Temajuk, di ujung Kalimantan Barat. Proyek yang paling personal buatku.
+- **[Materi-Statistika](https://github.com/Hendridev/Materi-Statistika)** — catatanku belajar statistika, ditulis sambil jalan pakai Python.
+- **[Skincare-Sentiment-Analysis](https://github.com/Hendridev/Skincare-Sentiment-Analysis)** — membaca ribuan ulasan skincare, lalu menebak mana yang puas dan mana yang kecewa.
+
 <details>
-<summary><b>Lihat proyek lainnya</b></summary>
+<summary><b>Proyek lama yang masih kusimpan</b></summary>
 
 <br/>
 
-- **[tiny-crud](https://github.com/Hendridev/tiny-crud)** — eksperimen CRUD ringkas dengan Astro
-- **[temajuk-virtualtour](https://github.com/Hendridev/temajuk-virtualtour)** — virtual tour Temajuk, Kalimantan Barat
-- **[Materi-Statistika](https://github.com/Hendridev/Materi-Statistika)** — materi & latihan statistika dengan Python
-- **[Skincare-Sentiment-Analysis](https://github.com/Hendridev/Skincare-Sentiment-Analysis)** — analisis sentimen produk skincare
-- **[ARIMA_Website](https://github.com/Hendridev/ARIMA_Website)** — aplikasi forecasting berbasis ARIMA
-- **[Vue-pomotime](https://github.com/Hendridev/Vue-pomotime)** — timer Pomodoro interaktif dengan Vue.js
-- **[musicPlayer](https://github.com/Hendridev/musicPlayer)** — pemutar musik lo-fi dengan JavaScript native
+- **[ARIMA_Website](https://github.com/Hendridev/ARIMA_Website)** — forecasting pakai ARIMA, dibungkus jadi website
+- **[Vue-pomotime](https://github.com/Hendridev/Vue-pomotime)** — timer Pomodoro pakai Vue, dari masa-masa belajar framework
+- **[musicPlayer](https://github.com/Hendridev/musicPlayer)** — pemutar musik lo-fi JavaScript native, responsif
+- **[python-face_recognition](https://github.com/Hendridev/python-face_recognition)** — deteksi wajah sederhana pakai Python
 
 </details>
 
-## 05 — GitHub Stats
+## Statistik
+
+Angka-angka ini bergerak sendiri, jadi anggap saja ini dashboard kecilku. 📊
+
+### Ringkasan
 
 <div align="center">
 
 <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Hendridev&theme=github_dark"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Hendridev&theme=github" alt="Ringkasan profil Hendri" width="100%"/>
+</picture>
+
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Hendridev&show_icons=true&include_all_commits=true&count_private=true&bg_color=0C2635&title_color=5BB5D9&text_color=EAF4F9&icon_color=8FCDE6&border_color=21455A"/>
-  <img src="https://github-readme-stats.vercel.app/api?username=Hendridev&show_icons=true&include_all_commits=true&count_private=true&bg_color=F0F7FB&title_color=065A7D&text_color=17333F&icon_color=0B7CA6&border_color=DCE9EF" alt="Hendri's GitHub stats" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=Hendridev&show_icons=true&include_all_commits=true&count_private=true&bg_color=F0F7FB&title_color=065A7D&text_color=17333F&icon_color=0B7CA6&border_color=DCE9EF" alt="Statistik GitHub Hendri" height="165"/>
 </picture>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Hendridev&layout=compact&bg_color=0C2635&title_color=5BB5D9&text_color=EAF4F9&border_color=21455A"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hendridev&layout=compact&bg_color=F0F7FB&title_color=065A7D&text_color=17333F&border_color=DCE9EF" alt="Hendri's top languages" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hendridev&layout=compact&bg_color=F0F7FB&title_color=065A7D&text_color=17333F&border_color=DCE9EF" alt="Bahasa yang paling sering kupakai" height="165"/>
 </picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Hendridev&background=0C2635&border=21455A&stroke=5BB5D9&ring=5BB5D9&fire=D9A066&currStreakNum=EAF4F9&sideNums=EAF4F9&currStreakLabel=5BB5D9&sideLabels=ACC6D3&dates=84A6B6"/>
-  <img src="https://streak-stats.demolab.com/?user=Hendridev&background=F0F7FB&border=DCE9EF&stroke=0B7CA6&ring=0B7CA6&fire=C08552&currStreakNum=17333F&sideNums=17333F&currStreakLabel=065A7D&sideLabels=5C707A&dates=8AA3AE" alt="Hendri's GitHub streak"/>
+  <img src="https://streak-stats.demolab.com/?user=Hendridev&background=F0F7FB&border=DCE9EF&stroke=0B7CA6&ring=0B7CA6&fire=C08552&currStreakNum=17333F&sideNums=17333F&currStreakLabel=065A7D&sideLabels=5C707A&dates=8AA3AE" alt="Streak kontribusi Hendri"/>
 </picture>
 
 </div>
+
+### Bahasa & ritme kerja
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Hendridev&theme=github_dark"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Hendridev&theme=github" alt="Repo per bahasa" width="49%"/>
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Hendridev&theme=github_dark"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Hendridev&theme=github" alt="Bahasa dengan commit terbanyak" width="49%"/>
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Hendridev&theme=github_dark"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Hendridev&theme=github" alt="Statistik kontribusi" width="49%"/>
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Hendridev&theme=github_dark&utcOffset=7"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Hendridev&theme=github&utcOffset=7" alt="Jam paling produktif (WIB)" width="49%"/>
+</picture>
+
+</div>
+
+### Kontribusi
+
+Ularnya yang kerja, aku yang commit. 🐍
 
 <div align="center">
 
@@ -116,15 +152,17 @@ Developer dari **Pontianak, Kalimantan Barat** yang percaya aplikasi bisnis haru
 
 </div>
 
-## 06 — Connect
+## Ngobrol yuk
+
+Kalau kamu lagi bangun dashboard, landing page, atau sekadar mau tukar cerita soal Laravel dan data — sapa saja. Aku biasanya membalas lebih cepat kalau sambil ngopi. ☕
 
 <div align="center">
 
 <a href="https://github.com/Hendridev"><img src="https://img.shields.io/badge/GitHub-Hendridev-0B7CA6?style=for-the-badge&logo=github&logoColor=white&labelColor=04455F" alt="GitHub"/></a>
-<a href="https://orcid.org/0009-0009-3825-2450"><img src="https://img.shields.io/badge/ORCID-Profile-A6CE39?style=for-the-badge&logo=orcid&logoColor=white&labelColor=04455F" alt="ORCID"/></a>
+<a href="https://orcid.org/0009-0009-3825-2450"><img src="https://img.shields.io/badge/ORCID-Profilku-A6CE39?style=for-the-badge&logo=orcid&logoColor=white&labelColor=04455F" alt="ORCID"/></a>
 
 <br/><br/>
 
-<sub>☕ Diseduh pelan-pelan di Pontianak, Kalimantan Barat 🇮🇩</sub>
+<sub>Ditulis dari Pontianak, Kalimantan Barat — terima kasih sudah mampir. 🇮🇩</sub>
 
 </div>
