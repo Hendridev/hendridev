@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="28" viewBox="0 0 1200 28" role="img" aria-label="">
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#8FCDE6"/><stop offset=".5" stop-color="#0B7CA6"/><stop offset="1" stop-color="#04455F"/></linearGradient>
+<style>@keyframes dash{to{stroke-dashoffset:-56}}@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}.line{stroke-dasharray:14 14;animation:dash 2.4s linear infinite}.cup{animation:bob 3s ease-in-out infinite}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style></defs>
+<line class="line" x1="0" y1="14" x2="552" y2="14" stroke="url(#g)" stroke-width="3" stroke-linecap="round"/>
+<line class="line" x1="648" y1="14" x2="1200" y2="14" stroke="url(#g)" stroke-width="3" stroke-linecap="round"/>
+<g class="cup"><path d="M578 8h34l-4 14a6 6 0 0 1-6 5h-14a6 6 0 0 1-6-5z" fill="#0B7CA6"/><path d="M612 11h5a6 6 0 0 1 0 12h-6" fill="none" stroke="#0B7CA6" stroke-width="3"/></g>
+</svg>
