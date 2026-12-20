@@ -3,17 +3,17 @@
 
 <a href="https://github.com/Hendridev?tab=repositories">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-v9-dark.svg"/>
-  <img src="./assets/hero-v9-light.svg" alt="Hendri Agustono — Full-Stack Developer from Pontianak, Indonesia" width="100%"/>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-v10-dark.svg"/>
+  <img src="./assets/hero-v10-light.svg" alt="Hendri Agustono — Full-Stack Developer from Pontianak, Indonesia" width="100%"/>
 </picture>
 </a>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/marquee-v9-dark.svg"/>
-  <img src="./assets/marquee-v9-light.svg" alt="Laravel, Vue, Astro, Tailwind CSS, Alpine.js, PHP, MySQL, Python, Figma" width="100%"/>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/marquee-v10-dark.svg"/>
+  <img src="./assets/marquee-v10-light.svg" alt="Laravel, Vue, Astro, Tailwind CSS, Alpine.js, PHP, MySQL, Python, Figma" width="100%"/>
 </picture>
 
-<img src="./assets/about-banner-v9.svg" alt="About Hendri Agustono" width="100%"/>
+<img src="./assets/about-banner-v10.svg" alt="About Hendri Agustono" width="100%"/>
 
 I'm a developer based in Pontianak, Indonesia. Most of my work is building web applications for business operations — above all dashboards, where data that used to live in chat threads, paper notes, and scattered spreadsheets finally becomes readable in one place.
 
@@ -23,7 +23,7 @@ Outside of that, I build small things to learn: a virtual tour of my hometown, s
 
 **Currently focused on** — an operations dashboard built with Laravel, a design system that stays consistent, and learning data science the slow way: statistics, forecasting, and AI that actually gets used.
 
-<img src="./assets/header-work-v9.svg" alt="Selected Work" width="100%"/>
+<img src="./assets/header-work-v10.svg" alt="Selected Work" width="100%"/>
 
 | Project | What it is | Stack | Year |
 |---|---|---|---|
@@ -40,7 +40,7 @@ Laravel and MySQL on the backend. On the frontend, only as much as the problem n
 
 I'd rather ship a boring system people can maintain than a clever one nobody dares to touch.
 
-<img src="./assets/stats-banner-v9.svg" alt="Statistics — the numbers behind the work" width="100%"/>
+<img src="./assets/stats-banner-v10.svg" alt="Statistics — the numbers behind the work" width="100%"/>
 
 <div align="center">
 
@@ -70,9 +70,9 @@ I'd rather ship a boring system people can maintain than a clever one nobody dar
 </div>
 
 <a href="https://github.com/Hendridev">
-<img src="./assets/contact-card-v9.svg" alt="Contact — let's build something maintainable" width="100%"/>
+<img src="./assets/contact-card-v10.svg" alt="Contact — let's build something maintainable" width="100%"/>
 </a>
 
 Building a dashboard or a landing page? Curious about Laravel, design systems, or data? Say hello here on GitHub. My ORCID is [0009-0009-3825-2450](https://orcid.org/0009-0009-3825-2450).
 
-<img src="./assets/footer-v9.svg" alt="Hendri Agustono — thanks for stopping by" width="100%"/>
+<img src="./assets/footer-v10.svg" alt="Hendri Agustono — thanks for stopping by" width="100%"/>
