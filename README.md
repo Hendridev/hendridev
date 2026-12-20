@@ -1,19 +1,19 @@
-<!-- lokale style guideline · brand #7C3AED · branddeep #5B21B6 · branddark #04455F · sky2 #76FF03 · warm #FF7A00
+<!-- lokale style guideline · brand #0A0A0A · branddeep #0A0A0A · branddark #04455F · sky2 #FFFFFF · warm #0A0A0A
      Articulat CF 500/600/700/800 as vector outlines · SMIL animation (runs inside GitHub README images) -->
 
 <a href="https://github.com/Hendridev?tab=repositories">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-v11-dark.svg"/>
-  <img src="./assets/hero-v11-light.svg" alt="Hendri Agustono — Full-Stack Developer from Pontianak, Indonesia" width="100%"/>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-v12-dark.svg"/>
+  <img src="./assets/hero-v12-light.svg" alt="Hendri Agustono — Full-Stack Developer from Pontianak, Indonesia" width="100%"/>
 </picture>
 </a>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/marquee-v11-dark.svg"/>
-  <img src="./assets/marquee-v11-light.svg" alt="Laravel, Vue, Astro, Tailwind CSS, Alpine.js, PHP, MySQL, Python, Figma" width="100%"/>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/marquee-v12-dark.svg"/>
+  <img src="./assets/marquee-v12-light.svg" alt="Laravel, Vue, Astro, Tailwind CSS, Alpine.js, PHP, MySQL, Python, Figma" width="100%"/>
 </picture>
 
-<img src="./assets/about-banner-v11.svg" alt="About Hendri Agustono" width="100%"/>
+<img src="./assets/about-banner-v12.svg" alt="About Hendri Agustono" width="100%"/>
 
 I'm a developer based in Pontianak, Indonesia. Most of my work is building web applications for business operations — above all dashboards, where data that used to live in chat threads, paper notes, and scattered spreadsheets finally becomes readable in one place.
 
@@ -23,7 +23,7 @@ Outside of that, I build small things to learn: a virtual tour of my hometown, s
 
 **Currently focused on** — an operations dashboard built with Laravel, a design system that stays consistent, and learning data science the slow way: statistics, forecasting, and AI that actually gets used.
 
-<img src="./assets/header-work-v11.svg" alt="Selected Work" width="100%"/>
+<img src="./assets/header-work-v12.svg" alt="Selected Work" width="100%"/>
 
 | Project | What it is | Stack | Year |
 |---|---|---|---|
@@ -40,22 +40,22 @@ Laravel and MySQL on the backend. On the frontend, only as much as the problem n
 
 I'd rather ship a boring system people can maintain than a clever one nobody dares to touch.
 
-<img src="./assets/stats-banner-v11.svg" alt="Statistics — the numbers behind the work" width="100%"/>
+<img src="./assets/stats-banner-v12.svg" alt="Statistics — the numbers behind the work" width="100%"/>
 
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Hendridev&show_icons=true&include_all_commits=true&count_private=true&bg_color=1E0F3D&title_color=A78BFA&text_color=F5F0FF&icon_color=76FF03&border_color=3B2A5E"/>
-  <img src="https://github-readme-stats.vercel.app/api?username=Hendridev&show_icons=true&include_all_commits=true&count_private=true&bg_color=F3EFFF&title_color=5B21B6&text_color=241040&icon_color=7C3AED&border_color=DDD3FA" alt="Hendri's GitHub statistics" height="165"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Hendridev&show_icons=true&include_all_commits=true&count_private=true&bg_color=111111&title_color=FFFFFF&text_color=E5E5E5&icon_color=FFFFFF&border_color=262626"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=Hendridev&show_icons=true&include_all_commits=true&count_private=true&bg_color=F7F7F7&title_color=0A0A0A&text_color=0A0A0A&icon_color=0A0A0A&border_color=E4E4E4" alt="Hendri's GitHub statistics" height="165"/>
 </picture>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Hendridev&layout=compact&bg_color=1E0F3D&title_color=A78BFA&text_color=F5F0FF&border_color=3B2A5E"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hendridev&layout=compact&bg_color=F3EFFF&title_color=5B21B6&text_color=241040&border_color=DDD3FA" alt="Languages I use most" height="165"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Hendridev&layout=compact&bg_color=111111&title_color=FFFFFF&text_color=E5E5E5&border_color=262626"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hendridev&layout=compact&bg_color=F7F7F7&title_color=0A0A0A&text_color=0A0A0A&border_color=E4E4E4" alt="Languages I use most" height="165"/>
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Hendridev&background=1E0F3D&border=3B2A5E&stroke=A78BFA&ring=A78BFA&fire=FF7A00&currStreakNum=F5F0FF&sideNums=F5F0FF&currStreakLabel=A78BFA&sideLabels=C4B5FD&dates=9B8AC4"/>
-  <img src="https://streak-stats.demolab.com/?user=Hendridev&background=F3EFFF&border=DDD3FA&stroke=7C3AED&ring=7C3AED&fire=FF7A00&currStreakNum=241040&sideNums=241040&currStreakLabel=5B21B6&sideLabels=6B5B95&dates=9B8AC4" alt="Contribution streak"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Hendridev&background=111111&border=262626&stroke=FFFFFF&ring=FFFFFF&fire=0A0A0A&currStreakNum=E5E5E5&sideNums=E5E5E5&currStreakLabel=FFFFFF&sideLabels=A3A3A3&dates=737373"/>
+  <img src="https://streak-stats.demolab.com/?user=Hendridev&background=F7F7F7&border=E4E4E4&stroke=0A0A0A&ring=0A0A0A&fire=0A0A0A&currStreakNum=0A0A0A&sideNums=0A0A0A&currStreakLabel=0A0A0A&sideLabels=5F5F5F&dates=737373" alt="Contribution streak"/>
 </picture>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Hendridev&theme=github_dark&utcOffset=7"/>
@@ -70,9 +70,9 @@ I'd rather ship a boring system people can maintain than a clever one nobody dar
 </div>
 
 <a href="https://github.com/Hendridev">
-<img src="./assets/contact-card-v11.svg" alt="Contact — let's build something maintainable" width="100%"/>
+<img src="./assets/contact-card-v12.svg" alt="Contact — let's build something maintainable" width="100%"/>
 </a>
 
 Building a dashboard or a landing page? Curious about Laravel, design systems, or data? Say hello here on GitHub. My ORCID is [0009-0009-3825-2450](https://orcid.org/0009-0009-3825-2450).
 
-<img src="./assets/footer-v11.svg" alt="Hendri Agustono — thanks for stopping by" width="100%"/>
+<img src="./assets/footer-v12.svg" alt="Hendri Agustono — thanks for stopping by" width="100%"/>
