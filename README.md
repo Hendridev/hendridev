@@ -3,17 +3,19 @@
 
 <a href="https://github.com/Hendridev?tab=repositories">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-v12-dark.svg"/>
-  <img src="./assets/hero-v12-light.svg" alt="Hendri Agustono — Full-Stack Developer from Pontianak, Indonesia" width="100%"/>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-v13-dark.svg"/>
+  <img src="./assets/hero-v13-light.svg" alt="Hendri Agustono — Full-Stack Developer from Pontianak, Indonesia" width="100%"/>
 </picture>
 </a>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/marquee-v12-dark.svg"/>
-  <img src="./assets/marquee-v12-light.svg" alt="Laravel, Vue, Astro, Tailwind CSS, Alpine.js, PHP, MySQL, Python, Figma" width="100%"/>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/marquee-v13-dark.svg"/>
+  <img src="./assets/marquee-v13-light.svg" alt="Laravel, Vue, Astro, Tailwind CSS, Alpine.js, PHP, MySQL, Python, Figma" width="100%"/>
 </picture>
 
-<img src="./assets/about-banner-v12.svg" alt="About Hendri Agustono" width="100%"/>
+<br/>
+
+<img src="./assets/about-banner-v13.svg" alt="About Hendri Agustono" width="100%"/>
 
 I'm a developer based in Pontianak, Indonesia. Most of my work is building web applications for business operations — above all dashboards, where data that used to live in chat threads, paper notes, and scattered spreadsheets finally becomes readable in one place.
 
@@ -23,7 +25,21 @@ Outside of that, I build small things to learn: a virtual tour of my hometown, s
 
 **Currently focused on** — an operations dashboard built with Laravel, a design system that stays consistent, and learning data science the slow way: statistics, forecasting, and AI that actually gets used.
 
-<img src="./assets/header-work-v12.svg" alt="Selected Work" width="100%"/>
+
+<img src="./assets/identity-v13.svg" alt="What I do — build for operations, design systems, data curiosity" width="100%"/>
+
+My identity as a coder is simple: I like software that respects the people who use it every day. Clear screens, honest data, predictable behavior — and code the next developer can read without fear.
+
+**Principles I work by**
+
+- **Clarity over cleverness** — if a screen needs explaining, the design isn't finished.
+- **Systems over screens** — reusable components and documented patterns, not one-off pages.
+- **Data with a question** — every chart should answer something someone actually asks.
+- **Ship, then refine** — a working dashboard today beats a perfect one next quarter.
+
+<br/>
+
+<img src="./assets/header-work-v13.svg" alt="Selected Work" width="100%"/>
 
 | Project | What it is | Stack | Year |
 |---|---|---|---|
@@ -40,7 +56,9 @@ Laravel and MySQL on the backend. On the frontend, only as much as the problem n
 
 I'd rather ship a boring system people can maintain than a clever one nobody dares to touch.
 
-<img src="./assets/stats-banner-v12.svg" alt="Statistics — the numbers behind the work" width="100%"/>
+<br/>
+
+<img src="./assets/stats-banner-v13.svg" alt="Statistics — the numbers behind the work" width="100%"/>
 
 <div align="center">
 
@@ -69,10 +87,14 @@ I'd rather ship a boring system people can maintain than a clever one nobody dar
 
 </div>
 
+<br/>
+
 <a href="https://github.com/Hendridev">
-<img src="./assets/contact-card-v12.svg" alt="Contact — let's build something maintainable" width="100%"/>
+<img src="./assets/contact-card-v13.svg" alt="Contact — let's build something maintainable" width="100%"/>
 </a>
 
 Building a dashboard or a landing page? Curious about Laravel, design systems, or data? Say hello here on GitHub. My ORCID is [0009-0009-3825-2450](https://orcid.org/0009-0009-3825-2450).
 
-<img src="./assets/footer-v12.svg" alt="Hendri Agustono — thanks for stopping by" width="100%"/>
+<br/>
+
+<img src="./assets/footer-v13.svg" alt="Hendri Agustono — thanks for stopping by" width="100%"/>
