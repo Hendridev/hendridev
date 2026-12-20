@@ -13,7 +13,7 @@
   <img src="./assets/marquee-v6-light.svg" alt="Laravel, Vue, Astro, Tailwind CSS, Alpine.js, PHP, MySQL, Python, Figma" width="100%"/>
 </picture>
 
-## About
+<img src="./assets/about-banner-v8.svg" alt="About Hendri Agustono" width="100%"/>
 
 I'm a developer based in Pontianak, Indonesia. Most of my work is building web applications for business operations — above all dashboards, where data that used to live in chat threads, paper notes, and scattered spreadsheets finally becomes readable in one place.
 
@@ -40,7 +40,7 @@ Laravel and MySQL on the backend. On the frontend, only as much as the problem n
 
 I'd rather ship a boring system people can maintain than a clever one nobody dares to touch.
 
-<img src="./assets/header-stats.svg" alt="Statistics" width="100%"/>
+<img src="./assets/stats-banner-v8.svg" alt="Statistics — the numbers behind the work" width="100%"/>
 
 <div align="center">
 
@@ -69,8 +69,10 @@ I'd rather ship a boring system people can maintain than a clever one nobody dar
 
 </div>
 
-<img src="./assets/header-contact.svg" alt="Contact" width="100%"/>
+<a href="https://github.com/Hendridev">
+<img src="./assets/contact-card-v8.svg" alt="Contact — let's build something maintainable" width="100%"/>
+</a>
 
 Building a dashboard or a landing page? Curious about Laravel, design systems, or data? Say hello here on GitHub. My ORCID is [0009-0009-3825-2450](https://orcid.org/0009-0009-3825-2450).
 
-<sub>Pontianak, West Kalimantan, Indonesia · Thanks for stopping by.</sub>
+<img src="./assets/footer-v8.svg" alt="Hendri Agustono — thanks for stopping by" width="100%"/>
