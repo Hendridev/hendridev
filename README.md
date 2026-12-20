@@ -107,15 +107,6 @@ Developer dari **Pontianak, Kalimantan Barat** yang percaya aplikasi bisnis haru
 
 </div>
 
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Hendridev/hendridev/output/github-contribution-grid-snake-dark.svg"/>
-  <img src="https://raw.githubusercontent.com/Hendridev/hendridev/output/github-contribution-grid-snake.svg" alt="Animasi contribution graph Hendri" width="100%"/>
-</picture>
-
-</div>
-
 ## 06 — Connect
 
 <div align="center">
