@@ -3,8 +3,8 @@
 
 <a href="https://github.com/Hendridev?tab=repositories">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-v6-dark.svg"/>
-  <img src="./assets/hero-v6-light.svg" alt="Hendri Agustono — Full-Stack Developer from Pontianak, Indonesia" width="100%"/>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-v7-dark.svg"/>
+  <img src="./assets/hero-v7-light.svg" alt="Hendri Agustono — Full-Stack Developer from Pontianak, Indonesia" width="100%"/>
 </picture>
 </a>
 
@@ -21,7 +21,7 @@ Outside of that, I build small things to learn: a virtual tour of my hometown, s
 
 > “Gonna learn anything, literally anything.”
 
-**Currently focused on** — an outlet operations dashboard built with Laravel, a design system that stays consistent, and learning data science the slow way: statistics, forecasting, and AI that actually gets used.
+**Currently focused on** — an operations dashboard built with Laravel, a design system that stays consistent, and learning data science the slow way: statistics, forecasting, and AI that actually gets used.
 
 <img src="./assets/header-work.svg" alt="Selected Work" width="100%"/>
 
@@ -71,6 +71,6 @@ I'd rather ship a boring system people can maintain than a clever one nobody dar
 
 <img src="./assets/header-contact.svg" alt="Contact" width="100%"/>
 
-Building a dashboard or a landing page? Curious about Laravel, design systems, or data? Say hello here on GitHub — I usually reply faster with coffee nearby. My ORCID is [0009-0009-3825-2450](https://orcid.org/0009-0009-3825-2450).
+Building a dashboard or a landing page? Curious about Laravel, design systems, or data? Say hello here on GitHub. My ORCID is [0009-0009-3825-2450](https://orcid.org/0009-0009-3825-2450).
 
 <sub>Pontianak, West Kalimantan, Indonesia · Thanks for stopping by.</sub>
